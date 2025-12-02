@@ -1,0 +1,121 @@
+
+/* GLOBAL RESET*/
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free", Roboto, sans-serif;
+    font-weight: bold;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* COULEURS */
+@define-color bg_dark #1e1e2e;
+@define-color accent_pink #f5c2e7;
+@define-color text_light #fce1e4;
+@define-color urgent_red #f38ba8;
+
+
+/* BARRE DU HAUT*/
+
+
+window#waybar.top {
+    background: transparent;
+    color: @text_light;
+    font-size: 13px;
+}
+
+
+#custom-arch, #workspaces, #clock, #pulseaudio, 
+#bluetooth, #network, #battery, #custom-power {
+    background-color: @bg_dark;
+    color: @text_light;
+    border: 1px solid @accent_pink;
+    border-radius: 15px;
+    
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+
+#custom-arch {
+    color: @accent_pink;
+    font-size: 16px;
+    padding-left: 8px;  
+    padding-right: 12px; 
+}
+
+
+    padding-left: 5px;
+    padding-right: 12px;
+}
+
+/* Ajustements standards */
+#workspaces button {
+    padding: 0 5px;
+    color: #9399b2;
+}
+#workspaces button.active {
+    color: @accent_pink;
+    border-bottom: 2px solid @accent_pink;
+}
+
+#custom-power {
+    color: @urgent_red;
+    padding-right: 12px;
+}
+
+
+/* DOCK DU BAS*/
+
+
+window#waybar.bottom {
+    background-color: transparent;
+}
+
+window#waybar.bottom .modules-center {
+    background-color: @bg_dark;
+    border: 2px solid @accent_pink;
+    border-radius: 99px;
+    padding: 2px 10px;
+    margin-bottom: 2px;
+}
+
+/* Les icônes */
+window#waybar.bottom label {
+    /* 1. TAILLE RÉDUITE (C'était 32px, on passe à 24px) */
+    font-size: 24px;
+    color: @text_light;
+    
+    /* Espacement (On garde de la place pour cliquer facilement) */
+    margin: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    
+    background: transparent;
+    transition: color 0.2s ease; /* Transition douce uniquement sur la couleur */
+}
+
+/*HOVER*/
+window#waybar.bottom label:hover {
+    color: @accent_pink; /* L'icône devient juste Rose */
+    background: transparent;
+    box-shadow: none;
+}
+
+window#waybar.bottom tooltip {
+    background: @bg_dark;
+    border: 1px solid @accent_pink;
+    border-radius: 10px;
+}

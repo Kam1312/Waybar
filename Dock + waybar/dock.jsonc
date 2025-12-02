@@ -1,0 +1,57 @@
+{
+    "name": "bottom",
+    "layer": "top",
+    "position": "bottom",
+    "margin-bottom": 0,
+    "modules-center": [
+        "custom/app_4_Menu Arch",
+        "custom/app_1_Firefox",
+        "custom/app_3_Discord",
+        "custom/app_4_Steam",
+        "custom/app_5_Fichiers",
+        "custom/app_6_Code",
+        "custom/app_6_Param\u00e8tres"
+    ],
+    "custom/app_4_Menu Arch": {
+        "format": "\uf303",
+        "on-click": "rofi -show drun",
+        "tooltip": true,
+        "tooltip-format": "Menu Arch"
+    },
+    "custom/app_1_Firefox": {
+        "format": "\uf269",
+        "on-click": "firefox",
+        "tooltip": true,
+        "tooltip-format": "Firefox"
+    },
+    "custom/app_3_Discord": {
+        "format": "\uf1ff",
+        "on-click": "discord",
+        "tooltip": true,
+        "tooltip-format": "Discord"
+    },
+    "custom/app_4_Steam": {
+        "format": "\uf1b6",
+        "on-click": "steam",
+        "tooltip": true,
+        "tooltip-format": "Steam"
+    },
+    "custom/app_5_Fichiers": {
+        "format": "\uf07c",
+        "on-click": "thunar",
+        "tooltip": true,
+        "tooltip-format": "Fichiers"
+    },
+    "custom/app_6_Code": {
+        "format": "\uf121",
+        "on-click": "code",
+        "tooltip": true,
+        "tooltip-format": "Code"
+    },
+    "custom/app_6_Param\u00e8tres": {
+        "format": "\uf013",
+        "on-click": "nwg-look",
+        "tooltip": true,
+        "tooltip-format": "Param\u00e8tres"
+    }
+}
